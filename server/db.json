@@ -1,0 +1,18 @@
+{
+  "expenses": [
+    {
+      "id": "d3c1c666-47a5-4110-b6cd-7cf1d3c384c3",
+      "label": "Quibusdam qui dolor ",
+      "amount": 63,
+      "date": "2018-11-23",
+      "category": "Food & Dining"
+    },
+    {
+      "id": "7e65d832-020f-4a41-8281-3899b96a21c0",
+      "label": "Modi alias facere se",
+      "amount": 13,
+      "date": "1995-08-16",
+      "category": "Shopping"
+    }
+  ]
+}
